@@ -1,0 +1,1 @@
+**Link de recursos:** [Haga clic aquí](https://github.com/PIDESALUD/conectaton-2026/tree/master/resources)
